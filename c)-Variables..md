@@ -8,4 +8,7 @@ Dentro de cualquier script de **Python** podremos declarar cuantas variables que
 2. El nombre de nuestras variables debe de iniciar con un caracter del alfabeto o un simbolo `_`.
 
 
+***
+
+
 Ahora que sabes lo básico a cerca de las variables puedes revisar la carpeta [variables](https://github.com/MayJailer/python/tree/master/variables) de este mismo repositorio.
